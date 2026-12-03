@@ -18,8 +18,9 @@ UNWANTED/
 .env
 .env.local
 
-# Production build artifacts
+# Production build artifacts & Netlify state
 client/dist/
+.netlify/
 
 # Logs
 npm-debug.log*
