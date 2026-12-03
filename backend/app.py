@@ -10,8 +10,10 @@ from graph_engine import CampusGraphEngine
 
 def create_app(data_path=None):
     app = Flask(__name__)
-    # Enable CORS for all origins so React Vite dev server (typically port 5173 or 3000) can connect smoothly
-    CORS(app, resources={r"/api/*": {"origins": "*"}})
+    # Enable CORS so React/Vite frontend (local or Netlify) can connect cleanly
+    raw_origins = os.environ.get("ALLOWED_ORIGINS", "*").strip()
+    cors_origins = [o.strip() for o in raw_origins.split(",") if o.strip()] if raw_origins != "*" else "*"
+    CORS(app, resources={r"/api/*": {"origins": cors_origins}})
 
     engine = CampusGraphEngine(data_path=data_path)
 
@@ -298,8 +300,10 @@ def create_app(data_path=None):
 
     return app
 
+app = create_app()
+
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5001))
-    app = create_app()
+    debug_mode = os.environ.get("FLASK_DEBUG", "false").lower() == "true"
     print(f"🚀 Starting Smart Campus Navigation System Backend on http://127.0.0.1:{port}")
-    app.run(host="0.0.0.0", port=port, debug=True)
+    app.run(host="0.0.0.0", port=port, debug=debug_mode)
