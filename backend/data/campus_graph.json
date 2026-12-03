@@ -1,0 +1,573 @@
+{
+  "campus_name": "Indian Institute of Technology Bombay (IITB) - Powai Campus",
+  "disclaimer": "Real IIT Bombay campus coordinates (OpenStreetMap) with curated pedestrian walkway metrics for MM0705 Discrete Mathematics Graph Theory routing.",
+  "center": {
+    "lat": 19.1325,
+    "lng": 72.9135,
+    "zoom": 16
+  },
+  "coordinate_system": {
+    "view_box": "0 0 1000 700",
+    "width": 1000,
+    "height": 700
+  },
+  "categories": [
+    {
+      "id": "academic",
+      "name": "Academic Buildings",
+      "color": "#2563eb"
+    },
+    {
+      "id": "laboratories",
+      "name": "Labs & Computing",
+      "color": "#0891b2"
+    },
+    {
+      "id": "administration",
+      "name": "Administration & Gates",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "accommodation",
+      "name": "Hostels",
+      "color": "#d97706"
+    },
+    {
+      "id": "food",
+      "name": "Canteens & Dining",
+      "color": "#ea580c"
+    },
+    {
+      "id": "medical",
+      "name": "IITB Hospital",
+      "color": "#dc2626"
+    },
+    {
+      "id": "recreation",
+      "name": "Sports & Cultural",
+      "color": "#059669"
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC_MG",
+      "name": "IIT Bombay Main Gate",
+      "short_name": "Main Gate",
+      "category": "administration",
+      "lat": 19.125953,
+      "lng": 72.916252,
+      "x": 837,
+      "y": 620,
+      "description": "Primary campus entrance off Adi Shankaracharya Marg, Powai security checkpoint.",
+      "has_ramp": true,
+      "has_elevator": false
+    },
+    {
+      "id": "LOC_H10",
+      "name": "Hostel 10",
+      "short_name": "Hostel 10",
+      "category": "accommodation",
+      "lat": 19.1286,
+      "lng": 72.91564,
+      "x": 797,
+      "y": 499,
+      "description": "Residential hostel near Main Gate Road and Gulmohar junction.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_GUL",
+      "name": "Gulmohar Restaurant & Guest House",
+      "short_name": "Gulmohar",
+      "category": "food",
+      "lat": 19.129798,
+      "lng": 72.91516,
+      "x": 765,
+      "y": 444,
+      "description": "Popular campus dining hall, bakery, and guest accommodation near academic entry.",
+      "has_ramp": true,
+      "has_elevator": false
+    },
+    {
+      "id": "LOC_HOS",
+      "name": "IIT Bombay Hospital",
+      "short_name": "IIT Hospital",
+      "category": "medical",
+      "lat": 19.130703,
+      "lng": 72.91425,
+      "x": 706,
+      "y": 403,
+      "description": "24/7 campus medical clinic, emergency ward, and pharmacy on West Campus Road.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_KRE",
+      "name": "KReSIT (CSE Department)",
+      "short_name": "KReSIT (CSE)",
+      "category": "laboratories",
+      "lat": 19.130423,
+      "lng": 72.915881,
+      "x": 813,
+      "y": 416,
+      "description": "Kanwal Rekhi School of Information Technology, CSE computing labs, and FC Kohli Auditorium.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_LHC",
+      "name": "Lecture Hall Complex (LHC)",
+      "short_name": "Lecture Hall",
+      "category": "academic",
+      "lat": 19.130755,
+      "lng": 72.916678,
+      "x": 865,
+      "y": 401,
+      "description": "Multi-story stepped lecture theatre complex for core engineering classes.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_CON",
+      "name": "Convocation Hall",
+      "short_name": "Convo Hall",
+      "category": "recreation",
+      "lat": 19.1321,
+      "lng": 72.914425,
+      "x": 717,
+      "y": 339,
+      "description": "Iconic domed Convocation Hall hosting graduations, Techfest, and Mood Indigo keynotes.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_MAIN",
+      "name": "Main Building (Administration)",
+      "short_name": "Main Building",
+      "category": "administration",
+      "lat": 19.132512,
+      "lng": 72.915827,
+      "x": 809,
+      "y": 320,
+      "description": "Central Administrative Headquarters, Director's Office, and Academic Registry.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_VMCC",
+      "name": "Victor Menezes Convention Centre",
+      "short_name": "VMCC",
+      "category": "academic",
+      "lat": 19.132445,
+      "lng": 72.917524,
+      "x": 920,
+      "y": 323,
+      "description": "Modern conference & lecture centre along Academic Avenue near Infinite Corridor.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_MECH",
+      "name": "Mechanical Engineering Department",
+      "short_name": "Mech Dept",
+      "category": "laboratories",
+      "lat": 19.133357,
+      "lng": 72.91643,
+      "x": 848,
+      "y": 282,
+      "description": "Department of Mechanical Engineering, CAD/robotics labs, and Infinite Corridor north wing.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_LIB",
+      "name": "Central Library",
+      "short_name": "Central Library",
+      "category": "academic",
+      "lat": 19.134069,
+      "lng": 72.914926,
+      "x": 750,
+      "y": 249,
+      "description": "Central Library building at the north end of Infinite Corridor with 24/7 reading hall.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_SAC",
+      "name": "Students' Activity Centre (SAC)",
+      "short_name": "SAC",
+      "category": "recreation",
+      "lat": 19.135166,
+      "lng": 72.913724,
+      "x": 672,
+      "y": 199,
+      "description": "Hub for student cultural clubs, indoor badminton/squash courts, and gym facilities.",
+      "has_ramp": true,
+      "has_elevator": false
+    },
+    {
+      "id": "LOC_GYM",
+      "name": "Gymkhana Ground",
+      "short_name": "Gymkhana",
+      "category": "recreation",
+      "lat": 19.134948,
+      "lng": 72.912368,
+      "x": 583,
+      "y": 209,
+      "description": "Central athletics ground, football/cricket pitches, and New Swimming Pool complex.",
+      "has_ramp": true,
+      "has_elevator": false
+    },
+    {
+      "id": "LOC_H9C",
+      "name": "Hostel 9 & Canteen",
+      "short_name": "Hostel 9",
+      "category": "food",
+      "lat": 19.135783,
+      "lng": 72.908401,
+      "x": 324,
+      "y": 171,
+      "description": "Hostel 9 residential quadrangle and late-night student canteen along Hostel Road.",
+      "has_ramp": true,
+      "has_elevator": false
+    },
+    {
+      "id": "LOC_H12",
+      "name": "Hostel 12 (Lakeside)",
+      "short_name": "Hostel 12",
+      "category": "accommodation",
+      "lat": 19.135511,
+      "lng": 72.904674,
+      "x": 80,
+      "y": 183,
+      "description": "Western lakeside student hostel complex overlooking Powai Lake.",
+      "has_ramp": true,
+      "has_elevator": true
+    },
+    {
+      "id": "LOC_H15",
+      "name": "Hostel 15",
+      "short_name": "Hostel 15",
+      "category": "accommodation",
+      "lat": 19.137774,
+      "lng": 72.914264,
+      "x": 707,
+      "y": 80,
+      "description": "North Campus multi-wing student hostel complex near Hillside Road.",
+      "has_ramp": true,
+      "has_elevator": true
+    }
+  ],
+  "walkways": [
+    {
+      "id": "W01",
+      "source": "LOC_MG",
+      "destination": "LOC_H10",
+      "distance_meters": 345,
+      "estimated_time_seconds": 256,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Main Gate Road shaded avenue toward Hostel 10."
+    },
+    {
+      "id": "W02",
+      "source": "LOC_MG",
+      "destination": "LOC_LHC",
+      "distance_meters": 615,
+      "estimated_time_seconds": 456,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "East Perimeter Road from Main Gate toward Lecture Hall Complex."
+    },
+    {
+      "id": "W03",
+      "source": "LOC_H10",
+      "destination": "LOC_GUL",
+      "distance_meters": 165,
+      "estimated_time_seconds": 122,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Main Gate Road sidewalk from Hostel 10 past Gulmohar."
+    },
+    {
+      "id": "W04",
+      "source": "LOC_H10",
+      "destination": "LOC_KRE",
+      "distance_meters": 235,
+      "estimated_time_seconds": 174,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Academic South Lane from Hostel 10 to KReSIT building."
+    },
+    {
+      "id": "W05",
+      "source": "LOC_H10",
+      "destination": "LOC_HOS",
+      "distance_meters": 315,
+      "estimated_time_seconds": 233,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "West Campus connector from Hostel 10 to IIT Hospital."
+    },
+    {
+      "id": "W06",
+      "source": "LOC_GUL",
+      "destination": "LOC_HOS",
+      "distance_meters": 160,
+      "estimated_time_seconds": 119,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "West Campus Lane from Gulmohar to IIT Hospital emergency gate."
+    },
+    {
+      "id": "W07",
+      "source": "LOC_GUL",
+      "destination": "LOC_KRE",
+      "distance_meters": 120,
+      "estimated_time_seconds": 89,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Short paved walkway connecting Gulmohar junction to KReSIT."
+    },
+    {
+      "id": "W08",
+      "source": "LOC_GUL",
+      "destination": "LOC_CON",
+      "distance_meters": 305,
+      "estimated_time_seconds": 226,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Tree-lined avenue from Gulmohar directly to Convocation Hall."
+    },
+    {
+      "id": "W09",
+      "source": "LOC_HOS",
+      "destination": "LOC_CON",
+      "distance_meters": 180,
+      "estimated_time_seconds": 133,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Paved hospital walkway leading north to Convocation Hall plaza."
+    },
+    {
+      "id": "W10",
+      "source": "LOC_HOS",
+      "destination": "LOC_GYM",
+      "distance_meters": 590,
+      "estimated_time_seconds": 437,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "West Campus Road past Staff Quarters toward Gymkhana Ground."
+    },
+    {
+      "id": "W11",
+      "source": "LOC_KRE",
+      "destination": "LOC_LHC",
+      "distance_meters": 105,
+      "estimated_time_seconds": 78,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Covered pedestrian plaza between KReSIT and Lecture Hall Complex."
+    },
+    {
+      "id": "W12",
+      "source": "LOC_KRE",
+      "destination": "LOC_MAIN",
+      "distance_meters": 265,
+      "estimated_time_seconds": 196,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Infinite Corridor south approach connecting KReSIT to Main Building."
+    },
+    {
+      "id": "W13",
+      "source": "LOC_LHC",
+      "destination": "LOC_VMCC",
+      "distance_meters": 240,
+      "estimated_time_seconds": 178,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Academic Avenue connecting Lecture Hall Complex to VMCC."
+    },
+    {
+      "id": "W14",
+      "source": "LOC_LHC",
+      "destination": "LOC_MAIN",
+      "distance_meters": 245,
+      "estimated_time_seconds": 181,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Central academic footpath from Lecture Hall Complex to Main Building."
+    },
+    {
+      "id": "W15",
+      "source": "LOC_LHC",
+      "destination": "LOC_MECH",
+      "distance_meters": 335,
+      "estimated_time_seconds": 248,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "East Academic express road from Lecture Hall Complex to Mechanical Dept."
+    },
+    {
+      "id": "W16",
+      "source": "LOC_CON",
+      "destination": "LOC_MAIN",
+      "distance_meters": 175,
+      "estimated_time_seconds": 130,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Ceremonial Convocation Plaza walkway to Main Building."
+    },
+    {
+      "id": "W17",
+      "source": "LOC_CON",
+      "destination": "LOC_LIB",
+      "distance_meters": 260,
+      "estimated_time_seconds": 193,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Shaded lawn path from Convocation Hall to Central Library."
+    },
+    {
+      "id": "W18",
+      "source": "LOC_CON",
+      "destination": "LOC_GYM",
+      "distance_meters": 440,
+      "estimated_time_seconds": 326,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "West Campus link from Convocation Hall to Gymkhana Ground."
+    },
+    {
+      "id": "W19",
+      "source": "LOC_MAIN",
+      "destination": "LOC_VMCC",
+      "distance_meters": 205,
+      "estimated_time_seconds": 152,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Paved plaza corridor linking Main Building to VMCC."
+    },
+    {
+      "id": "W20",
+      "source": "LOC_MAIN",
+      "destination": "LOC_MECH",
+      "distance_meters": 130,
+      "estimated_time_seconds": 96,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Infinite Corridor main covered spine from Main Building to Mechanical Dept."
+    },
+    {
+      "id": "W21",
+      "source": "LOC_MAIN",
+      "destination": "LOC_LIB",
+      "distance_meters": 225,
+      "estimated_time_seconds": 312,
+      "is_accessible": false,
+      "is_blocked": false,
+      "description": "Steep outdoor stone stairs & terrace shortcut from Main Building to Central Library (Stairs only - Not Wheelchair Accessible)."
+    },
+    {
+      "id": "W22",
+      "source": "LOC_VMCC",
+      "destination": "LOC_MECH",
+      "distance_meters": 175,
+      "estimated_time_seconds": 130,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "East academic walkway from VMCC to Mechanical Engineering."
+    },
+    {
+      "id": "W23",
+      "source": "LOC_MECH",
+      "destination": "LOC_LIB",
+      "distance_meters": 205,
+      "estimated_time_seconds": 152,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Infinite Corridor north ramp from Mechanical Dept to Central Library."
+    },
+    {
+      "id": "W24",
+      "source": "LOC_LIB",
+      "destination": "LOC_SAC",
+      "distance_meters": 200,
+      "estimated_time_seconds": 148,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "North Academic walkway from Central Library to Students' Activity Centre."
+    },
+    {
+      "id": "W25",
+      "source": "LOC_MAIN",
+      "destination": "LOC_SAC",
+      "distance_meters": 425,
+      "estimated_time_seconds": 315,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Central Campus avenue passing Main Building lawns toward SAC."
+    },
+    {
+      "id": "W26",
+      "source": "LOC_SAC",
+      "destination": "LOC_GYM",
+      "distance_meters": 165,
+      "estimated_time_seconds": 122,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Paved sports promenade between SAC and Gymkhana Ground."
+    },
+    {
+      "id": "W27",
+      "source": "LOC_SAC",
+      "destination": "LOC_H15",
+      "distance_meters": 340,
+      "estimated_time_seconds": 252,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Hostel Road north avenue from SAC toward Hostel 15."
+    },
+    {
+      "id": "W28",
+      "source": "LOC_GYM",
+      "destination": "LOC_H15",
+      "distance_meters": 430,
+      "estimated_time_seconds": 319,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Swimming Pool & Hostel 1 road connecting Gymkhana to Hostel 15."
+    },
+    {
+      "id": "W29",
+      "source": "LOC_GYM",
+      "destination": "LOC_H9C",
+      "distance_meters": 490,
+      "estimated_time_seconds": 363,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Hostel Road west corridor passing Hostel 2-9 to Hostel 9 Canteen."
+    },
+    {
+      "id": "W30",
+      "source": "LOC_H9C",
+      "destination": "LOC_H12",
+      "distance_meters": 450,
+      "estimated_time_seconds": 333,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "Lakeside Hostel Road from Hostel 9 Canteen to Hostel 12."
+    },
+    {
+      "id": "W31",
+      "source": "LOC_HOS",
+      "destination": "LOC_H12",
+      "distance_meters": 1310,
+      "estimated_time_seconds": 970,
+      "is_accessible": true,
+      "is_blocked": false,
+      "description": "West Lakeside perimeter road from IIT Hospital past Hostel 11 to Hostel 12."
+    }
+  ]
+}
